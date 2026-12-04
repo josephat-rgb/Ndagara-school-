@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ndagara Secondary School - Kagera</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f6fb;color:#222}
+header{background:#0b2a6b;color:#fff;padding:20px;text-align:center}
+header h1{font-size:28px} header p{color:#ffcc00}
+nav{background:#ffcc00;padding:12px;text-align:center}
+nav a{margin:0 10px;color:#0b2a6b;font-weight:bold;text-decoration:none}
+.hero{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200');background-size:cover;color:#fff;text-align:center;padding:70px 20px}
+.hero h2{font-size:32px;margin-bottom:10px}
+.btn{display:inline-block;background:#ffcc00;color:#0b2a6b;padding:12px 25px;border-radius:25px;font-weight:bold;text-decoration:none;margin:10px}
+.btn2{background:#fff}
+section{padding:35px 20px;max-width:900px;margin:auto}
+.card{background:#fff;padding:20px;border-radius:15px;box-shadow:0 2px 10px #0001;margin-bottom:15px}
+input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+button{background:#0b2a6b;color:#fff;padding:13px;border:none;border-radius:8px;width:100%;font-weight:bold}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery img{width:100%;border-radius:10px;height:140px;object-fit:cover}
+table{width:100%;border-collapse:collapse} td,th{border:1px solid #ddd;padding:8px;text-align:center}
+footer{background:#0b2a6b;color:#fff;text-align:center;padding:30px 20px}
+.dev-img{width:110px;height:110px;border-radius:50%;border:4px solid #ffcc00;object-fit:cover}
+</style>
+</head>
+<body>
+
+<header>
+<h1>NDAGARA SECONDARY SCHOOL</h1>
+<p>Private School | Kagera, Tanzania | Elimu Bora, Maisha Bora</p>
+</header>
+
+<nav>
+<a href="#about">Kuhusu</a>
+<a href="#academics">Masomo</a>
+<a href="#admission">Admission</a>
+<a href="#results">Matokeo</a>
+<a href="#contact">Mawasiliano</a>
+</nav>
+
+<div class="hero">
+<h2>Karibu Ndagara Secondary School</h2>
+<p>Tunalea wanafunzi wenye nidhamu, maarifa na maadili bora.</p><br>
+<a class="btn" href="#admission">Apply Now</a>
+<a class="btn btn2" href="#results">View Results</a>
+</div>
+
+<section id="about">
+<div class="card"><h2>Kuhusu Sisi</h2><br>
+<p><b>Mission:</b> Kutoa elimu bora yenye ubora wa kimataifa.</p><br>
+<p><b>Vision:</b> Kuwa shule bora zaidi Kagera kwa ufaulu na nidhamu.</p><br>
+<p><b>Kwanini Ndagara?</b> Walimu wazoefu, maabara za kisasa, mazingira salama, na ufaulu wa juu NECTA.</p></div>
+</section>
+
+<section id="academics">
+<div class="card"><h2>Masomo - Form 1 hadi Form 4</h2><br>
+<p>✅ Science: Physics, Chemistry, Biology, Mathematics</p>
+<p>✅ Arts: History, Geography, Kiswahili, English</p>
+<p>✅ Business: Commerce, Book Keeping, Economics</p>
+<p>✅ Mengine: Civics, ICT, Bible Knowledge / Islamic Knowledge</p></div>
+</section>
+
+<section id="admission">
+<div class="card"><h2>Admission Form 2026</h2><br>
+<input placeholder="Jina la Mwanafunzi">
+<input type="date">
+<select><option>Chagua Jinsia</option><option>Mvulana</option><option>Msichana</option></select>
+<select><option>Class Unayoomba</option><option>Form 1</option><option>Form 2</option><option>Form 3</option><option>Form 4</option></select>
+<input placeholder="Jina la Mzazi">
+<input placeholder="Namba ya Simu ya Mzazi">
+<button onclick="alert('Asante! Maombi yako yamepokelewa. Tutawasiliana nawe.')">TUMA MAOMBI</button></div>
+</section>
+
+<section id="results">
+<div class="card"><h2>Angalia Matokeo</h2><br>
+<input id="sid" placeholder="Weka Student ID / Admission No. mfano: NDG/001">
+<button onclick="document.getElementById('res').style.display='block'">ANGALIA MATOKEO</button>
+<div id="res" style="display:none;margin-top:15px">
+<table><tr><th>Somo</th><th>Grade</th></tr>
+<tr><td>Mathematics</td><td>A</td></tr>
+<tr><td>English</td><td>B+</td></tr>
+<tr><td>Kiswahili</td><td>A</td></tr>
+<tr><td>Biology</td><td>B</td></tr>
+<tr><td>Chemistry</td><td>B+</td></tr>
+</table><p style="margin-top:10px"><b>Division: I - Points: 11</b></p></div></div>
+</section>
+
+<section>
+<div class="card"><h2>Habari & Matangazo</h2><br>
+<p>📢 <b>Shule Inafunguliwa:</b> Jan 12, 2026 - Wazazi wote mnakaribishwa</p><br>
+<p>📢 <b>Mtihani wa Mock:</b> Feb 2026 - Form 4 wajiandae</p><br>
+<p>📢 <b>Sports Day:</b> March 2026 - Mpira, Riadha na Mbio</p></div>
+</section>
+
+<section>
+<h2 style="text-align:center;margin-bottom:15px">Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600">
+<img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=600">
+<img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=600">
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600">
+</div>
+</section>
+
+<section id="contact">
+<div class="card"><h2>Wasiliana Nasi</h2><br>
+<p>📍 Kagera, Tanzania</p>
+<p>📞 +255 000 000 000</p>
+<p>📧 info@ndagara.ac.tz</p><br>
+<input placeholder="Jina lako">
+<input placeholder="Namba yako">
+<input placeholder="Ujumbe wako">
+<button onclick="alert('Ujumbe umetumwa!')">TUMA UJUMBE</button></div>
+</section>
+
+<footer>
+<img class="dev-img" src="https://via.placeholder.com/200" alt="Developer">
+<h3 style="margin-top:10px">Developed By</h3>
+<p style="color:#ffcc00;font-weight:bold">[JINA LAKO]</p>
+<p>Web Developer</p><br>
+<a class="btn" href="https://wa.me/255000000000">WhatsApp</a>
+<a class="btn btn2" href="mailto:you@gmail.com">Email</a>
+<p style="margin-top:20px;font-size:13px">© 2026 Ndagara Secondary School. All Rights Reserved.</p>
+</footer>
+
+</body>
+  </html>
